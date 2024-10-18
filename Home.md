@@ -5,7 +5,7 @@ Here you will find lab standard operating procedures, .... etc
 ## SOPs
 ### Lab Equipment & Software
 
-Biodex - 
+[[Biodex SOP]] - 
 SOP for using the Biodex
 
 EMG - 
