@@ -36,6 +36,7 @@ SOP for cleaning, filtering, and plotting force plate data
 ... etc
 
 ### Data Visualization
+Scientific Color Palettes
 ...
 
 ## Other Lab Guides
